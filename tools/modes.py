@@ -123,6 +123,8 @@ HEAD = """<!DOCTYPE html>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/style.css">
 <style>{style}</style>
+<meta name="google-adsense-account" content="ca-pub-4771928066316852">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4771928066316852" crossorigin="anonymous"></script>
 </head>
 <body class="lbg">
 <div id="pgbg"></div>

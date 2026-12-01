@@ -69,6 +69,10 @@ function cp(a,b){fs.mkdirSync(b,{recursive:true});for(const f of fs.readdirSync(
  for(const p of ["abyssal-prison/","abyssal-prison/wuthering-coast/","abyssal-prison/guild-boss/","abyssal-prison/seven-sages-of-liuli/","abyssal-prison/demon-conquest/"]) urls.push(SITE+"/game-modes/"+p);
  const today=BD;
  fs.writeFileSync(path.join(DIST,"sitemap.xml"),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>`<url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join("\n")+"\n</urlset>\n");
+ /* AdSense code on every public page (skips pages marked noindex, e.g. /account/) */
+ {const TAG=`<meta name="google-adsense-account" content="ca-pub-4771928066316852">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4771928066316852" crossorigin="anonymous"></script>\n`;
+  const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):e.name.endsWith(".html")?[path.join(d,e.name)]:[]);
+  for(const f of walk(DIST)){const h=fs.readFileSync(f,"utf8");if(h.includes("google-adsense-account")||/name="robots" content="noindex"/.test(h)&&!f.endsWith("404.html")||!h.includes("</head>"))continue;fs.writeFileSync(f,h.replace("</head>",TAG+"</head>"))}}
  fs.writeFileSync(path.join(DIST,"robots.txt"),`User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
  console.log("pages:",n,"sitemap urls:",urls.length,"errors:",errs.length?errs.slice(0,5):0);
 })();
