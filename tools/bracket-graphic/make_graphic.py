@@ -76,11 +76,49 @@ def font(size, cjk=False):
     return ImageFont.truetype(LAT, size)
 
 
+FALLBACKS = [p for p in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",) if os.path.exists(p)]
+_CMAPS = {}
+
+
+def _has_glyph(path, ch, index=0):
+    """True if the font file has a real glyph for ch (so names never show empty boxes)."""
+    key = (path, index)
+    if key not in _CMAPS:
+        try:
+            from fontTools.ttLib import TTFont
+            tt = TTFont(path, fontNumber=index, lazy=True)
+            _CMAPS[key] = set(tt.getBestCmap() or {})
+        except Exception:
+            _CMAPS[key] = None
+    cm = _CMAPS[key]
+    return True if cm is None else ord(ch) in cm
+
+
+def _font_for(ch, size):
+    """Main font first; then the CJK font; then other installed fonts; whichever has the character."""
+    order = [(LAT, 0)] + ([(CJK, 0)] if CJK else []) + [(p, 0) for p in FALLBACKS]
+    if ord(ch) >= 0x2E80 and CJK:
+        order.insert(0, (CJK, 0))
+    for path, idx in order:
+        if ch.isspace() or _has_glyph(path, ch, idx):
+            return _load(path, size, idx)
+    return _load(LAT, size, 0)
+
+
+_FONTS = {}
+
+
+def _load(path, size, idx=0):
+    k = (path, size, idx)
+    if k not in _FONTS:
+        _FONTS[k] = ImageFont.truetype(path, size, index=idx) if path.endswith(".ttc") else ImageFont.truetype(path, size)
+    return _FONTS[k]
+
+
 def runs(text, size):
-    lat, cj = font(size), font(size, True)
     out = []
     for ch in text:
-        f = cj if ord(ch) >= 0x2E80 else lat
+        f = _font_for(ch, size)
         if out and out[-1][1] is f:
             out[-1][0] += ch
         else:
