@@ -1,24 +1,35 @@
 /* Dubb_Gaming YouTube snapshot — id|published|views|seconds|title. Refreshed on request. */
-window.YT_SNAPSHOT="2026-11-18";
-window.YT_ROWS=`Nkoqw9Jatv8|2026-11-18|10|676|Patch Note HYPE!!! 19 November 2026
-yknmPnvHzoQ|2026-11-18|24|399|Seven Sages of Liuli META INTERNAL INJURY Min/Max!!
-wlxtMe8UPnw|2026-11-17|166|467|Seven Sages of Liuli META BURN Min/Max
-IqniJRKuLhw|2026-11-16|125|177|Spirit Beast Cultivation
-mv5jNuJ5sbk|2026-11-16|62|248|Colorful Gasaphon
-wWnw1QU0uEs|2026-11-16|141|345|Mysterious Box
-3FrJWO19wvw|2026-11-16|196|474|Seven Sages of Liuli META POISON Min/Max!!
-1X8akvCcjGs|2026-11-15|324|414|Black Friday Celebration!
-IydHmmhOnoI|2026-11-15|224|508|Homestead Game Modes
-sW3_ToPMRe0|2026-11-15|190|347|Homestead War Buildings!
-wdkgzX4CuLk|2026-11-15|146|514|Homestead Economy Buildings
-M472p8U3lh0|2026-11-12|283|218|New Game Mode Passes! Are they worth it??
-5OqQ0EO4fd4|2026-11-12|302|366|Patch Note HYPE!!!! 12 November 2026
-Xz_Mk_skjyM|2026-11-10|431|1444|New LEGENDARY Hero Kijuro!! Kit Review, Initial Build, & Final Verdict
-nRvVmxFW4Hs|2026-11-08|100|279|How to Install Aptoide on Android!
-18M__3fFiDc|2026-11-08|251|95|Absolute BEST Mobile Game of 2026!!
-S7wMAEKJ5iY|2026-11-08|215|176|Oceanic Treasure
+window.YT_SNAPSHOT="2026-12-08";
+window.YT_ROWS=`zVTZ8lYFEeg|2026-12-07|316|166|Massive changes to Campaign! New/Mid-Game players WATCH THIS!
+b_-WCifBUfU|2026-12-05|118|272|Championship Bracket Challenge!
+kBCcXSGVBN8|2026-12-03|351|761|Winter is here! Weekly Update!
+WgJjE7iSde4|2026-12-03|680|248|New LEGENDARY Hero AEL! Summoning!
+p2CzhgHW_bQ|2026-12-02|285|508|Patch Note HYPE!!! 3 December 2026
+BTvupur58oQ|2026-12-01|600|1512|Elemental City 30, 45, & 60 - December 2026
+aoTiBjKb1yY|2026-11-22|364|357|Seven Sages of Liuli META RESONANCE Min/Max
+8qKOBLxlU9A|2026-11-21|288|284|Seven Sages of Liuli META BLEED Min/Max
+3dhpseriMLY|2026-11-20|324|314|Seven Sages of Liuli META DIRECT DAMAGE Min/Max
+4RW3aQZvGDo|2026-11-20|361|178|New Legendary Hero AMORIEL! Summoning!
+zQHWwwU5fWA|2026-11-19|274|444|Seven Sages of Liuli META HP BURNING Min/Max
+Nkoqw9Jatv8|2026-11-18|313|676|Patch Note HYPE!!! 19 November 2026
+yknmPnvHzoQ|2026-11-18|179|399|Seven Sages of Liuli META INTERNAL INJURY Min/Max!!
+wlxtMe8UPnw|2026-11-17|273|467|Seven Sages of Liuli META BURN Min/Max
+IqniJRKuLhw|2026-11-16|205|177|Spirit Beast Cultivation
+mv5jNuJ5sbk|2026-11-16|72|248|Colorful Gasaphon
+wWnw1QU0uEs|2026-11-16|161|345|Mysterious Box
+3FrJWO19wvw|2026-11-16|282|474|Seven Sages of Liuli META POISON Min/Max!!
+1X8akvCcjGs|2026-11-15|343|414|Black Friday Celebration!
+IydHmmhOnoI|2026-11-15|262|508|Homestead Game Modes
+sW3_ToPMRe0|2026-11-15|205|347|Homestead War Buildings!
+wdkgzX4CuLk|2026-11-15|168|514|Homestead Economy Buildings
+M472p8U3lh0|2026-11-12|295|218|New Game Mode Passes! Are they worth it??
+5OqQ0EO4fd4|2026-11-12|311|366|Patch Note HYPE!!!! 12 November 2026
+Xz_Mk_skjyM|2026-11-10|544|1444|New LEGENDARY Hero Kijuro!! Kit Review, Initial Build, & Final Verdict
+nRvVmxFW4Hs|2026-11-08|207|279|How to Install Aptoide on Android!
+18M__3fFiDc|2026-11-08|264|95|Absolute BEST Mobile Game of 2026!!
+S7wMAEKJ5iY|2026-11-08|218|176|Oceanic Treasure
 0jEllghgOOQ|2026-11-08|101|272|Championship Bracket Challenge!!!
-S3BTRbB8N_M|2026-11-05|341|137|New LEGENDARY Hero KIJURO!!! Summoning
+S3BTRbB8N_M|2026-11-05|360|137|New LEGENDARY Hero KIJURO!!! Summoning
 2HsktyNA5DA|2026-11-04|327|323|Patch Note HYPE!!! 5 November 2026
 cUFlpNxWPP0|2026-11-02|316|437|Broken Lands Guide!
 a_Tlev2emNU|2026-11-02|163|195|Flower Breeding
