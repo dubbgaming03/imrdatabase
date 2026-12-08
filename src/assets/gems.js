@@ -22,7 +22,7 @@ function statics(){gl.querySelector(".psub").textContent=t("Database: Select an 
 fillSel("grar",[["",t("All rarities")],["Legend",t("Legend")],["Epic",t("Epic")],["Elite",t("Elite")]]);
 fillSel("gtyp",[["",t("All types")],["Active",t("Active")],["Passive",t("Passive")]]);
 fillSel("geff",[["",t("All effects")],...EFF.map(e=>[e,term(e)])]);
-{const s=$("gsort"),v=s.value||"rarity";fillSel("gsort",[["rarity",t("Sort: rarity")],["name",t("Sort: name")]]);s.value=v}
+{const s=$("gsort"),v=s.value||"new";fillSel("gsort",[["new",t("Sort: newest")],["rarity",t("Sort: rarity")],["name",t("Sort: name")]]);s.value=v}
 info()}
 function info(){const s=$("ginfo");s.replaceChildren();s.appendChild(el("h3",null,t("How Arcane Gems work")));const ul=el("ul","pobl");
 ["Unlocks after clearing Stage 12-10 on Hell difficulty. Each awakened hero can equip 1 Arcane Gem and uses its skill in battle.","Stars are raised by consuming copies of the same gem (0★ to 5★).","If the hero's Exclusive is Lv.4 or higher, the equipped gem can go up to 2 extra stars (6★–7★). These extra stars are lost when the gem is removed.","A 5★ gem can be disassembled into Primordial Shards: Elite ×1, Epic ×2, Legend ×3.","Removing or swapping a gem of Epic quality or higher costs Primordial Potions."].forEach(x=>ul.appendChild(el("li",null,t(x))));s.appendChild(ul);
@@ -36,7 +36,7 @@ s.appendChild(el("div","kn",t("Shown drop rates")+" · "+t("Source: game files."
 /* ---- list ---- */
 function grender(){const q=$("gq").value.trim().toLowerCase(),r=$("grar").value,ty=$("gtyp").value,ef=$("geff").value,s=$("gsort").value;
 let A=G.filter(g=>(!q||[g.en,nm(g),g.full.en,GX(g).full||""].join(" ").toLowerCase().includes(q))&&(!r||g.q===r)&&(!ty||typ(g)===ty)&&(!ef||g.full.en.includes("["+ef+"]")));
-A.sort((a,b)=>s==="name"?nm(a).localeCompare(nm(b),I18N.loc()):RK[a.q]-RK[b.q]||a.id-b.id);
+A.sort((a,b)=>s==="name"?nm(a).localeCompare(nm(b),I18N.loc()):s==="rarity"?RK[a.q]-RK[b.q]||a.id-b.id:b.id-a.id);/* "new": higher gem id = released later */
 window.GNL=A.map(x=>x.id);$("gcount").textContent=t("{a} of {b} Arcane Gems",{a:A.length,b:G.length});
 const gr=$("ggrid");gr.replaceChildren();A.forEach(g=>{const c=el("a","pc");c.href=PATH("gem-"+g.id);c.appendChild(gimg(g));const i=el("div","pinfo");i.appendChild(el("div","pn",nm(g)));
 const rr=el("div","prr "+g.q,t(g.q));rr.appendChild(el("span","gty"," · "+t(typ(g))+(g.cd[0]?" ("+g.cd[0]+")":"")));i.appendChild(rr);
@@ -46,7 +46,7 @@ c.appendChild(i);const go=()=>NAV("gem-"+g.id);c.onclick=e=>{if(e.ctrlKey||e.met
 /* ---- detail ---- */
 let CURG=null;
 function gshow(id){const g=G.find(x=>x.id===id);if(!g)return false;CURG=id;gd.replaceChildren();
-const b=el("button","back",t("← All Arcane Gems"));b.onclick=()=>NAV("gems");{const GL=window.GNL&&window.GNL.includes(id)?window.GNL:G.slice().sort((a,c)=>RK[a.q]-RK[c.q]||a.id-c.id).map(x=>x.id);gd.appendChild(NAVBAR(b,GL,id,k=>NAV("gem-"+k),k=>nm(G.find(x=>x.id===k)),k=>"gem-"+k))}
+const b=el("button","back",t("← All Arcane Gems"));b.onclick=()=>NAV("gems");{const GL=window.GNL&&window.GNL.includes(id)?window.GNL:G.slice().sort((a,c)=>c.id-a.id).map(x=>x.id);gd.appendChild(NAVBAR(b,GL,id,k=>NAV("gem-"+k),k=>nm(G.find(x=>x.id===k)),k=>"gem-"+k))}
 const h=el("div","pdhead gdhead "+g.q);h.appendChild(gimg(g));
 const tt=el("div");tt.appendChild(el("h1","pdh",nm(g)));const dm=el("div","pdm");dm.appendChild(el("b",g.q,t(g.q)));
 dm.appendChild(document.createTextNode(" · "+t(typ(g))+(g.cd[0]?" · "+t("Cooldown")+": "+t("{n} turns",{n:g.cd[0]+(g.cd[7]!==g.cd[0]?"→"+g.cd[7]:"")}):"")));tt.appendChild(dm);h.appendChild(tt);gd.appendChild(h);
