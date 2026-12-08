@@ -38,8 +38,9 @@ window.PATH=function(k){
  if(k.startsWith("dt:"))return "/damage-tags/"+sl(k.slice(3))+"/";
  return "/heroes/"+k+"/"};
 
-window.NAVP=function(k){const p=PATH(k);if(location.pathname!==p)history.pushState(null,"",p);SETMETA()};
-window.NAV=function(k){const p=PATH(k);if(location.pathname!==p)history.pushState(null,"",p);if(typeof route==="function")route();SETMETA();window.scrollTo(0,0)};
+/* Every in-site link loads a real page (Dec 2026), so AdSense Auto ads can place ads and vignettes on each page view. */
+window.NAVP=function(k){const p=PATH(k);if(location.pathname!==p){location.assign(p);return}SETMETA()};
+window.NAV=function(k){const p=PATH(k);if(location.pathname!==p){location.assign(p);return}if(typeof route==="function")route();SETMETA();window.scrollTo(0,0)};
 
 /* legacy #hash links from the old artifact */
 if(location.hash.length>1){const h=decodeURIComponent(location.hash.slice(1));history.replaceState(null,"",PATH(h==="home"?"home":h))}

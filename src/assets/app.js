@@ -97,7 +97,7 @@ let L=H.filter(h=>(!q||h.n.toLowerCase().includes(q)||h.f.toLowerCase().includes
 const TO=["SS","S","A","B","C","D","F"],tk=h=>{const t=(X[h.n]||[])[0],i=TO.indexOf(t);return i<0?99:i};
 const hc=(a,b)=>I18N.hn(a.n).localeCompare(I18N.hn(b.n),I18N.loc());L.sort((a,b)=>s==="tier"?tk(a)-tk(b)||RN.indexOf(a.r)-RN.indexOf(b.r)||hc(a,b):s==="rarity"?RN.indexOf(a.r)-RN.indexOf(b.r)||hc(a,b):hc(a,b));
 $("count").textContent=tx("{a} of {b} heroes \u00b7 {c} with kits \u00b7 {d} with stats \u00b7 {e} with details \u00b7 {f} with images",{a:L.length,b:H.length,c:Object.keys(C).length,d:Object.keys(S).length,e:Object.keys(X).length,f:IM.size});
-window.HNL=L.map(x=>x.n);const g=$("grid");g.replaceChildren();
+window.HNL=L.map(x=>x.n);try{sessionStorage.setItem("imr.hf",JSON.stringify({q:$("q").value,card:$("card").value,stat:$("stat").value,sort:$("sort").value,sel:Object.fromEntries(MSI.map(i=>[i,[...SEL[i]]]))}))}catch(e){}const g=$("grid");g.replaceChildren();
 L.forEach(h=>{const c=el("a","c");c.href=PATH(slug(h.n));c.appendChild(portrait(h.n));const inf=el("div","info");inf.appendChild(el("div","n",I18N.hn(h.n)));
 const row=el("div","r");row.appendChild(el("span",RC[h.r],tx(h.r)));inf.appendChild(row);
 const ln=(i,t,c)=>{const l=el("div","f"+(c?" "+c:""));if(i)l.appendChild(i);l.appendChild(document.createTextNode(t));inf.appendChild(l)};
@@ -133,5 +133,7 @@ pn.onclick=e=>e.stopPropagation()});
 document.addEventListener("click",()=>msClose());document.addEventListener("keydown",e=>{if(e.key==="Escape")msClose()});
 ["q","card","stat","sort"].forEach(i=>$(i).addEventListener("input",render));
 I18N.onChange(setLang);
+/* keep the hero list search/filters while clicking between pages in this tab */
+{let ss=null;try{ss=JSON.parse(sessionStorage.getItem("imr.hf")||"null")}catch(e){}if(ss){["q","card","stat","sort"].forEach(i=>{if(ss[i]!=null&&$(i))$(i).value=ss[i]});MSI.forEach(i=>{((ss.sel||{})[i]||[]).forEach(v=>SEL[i].add(v))})}}
 applyStatic();render();route();
 
