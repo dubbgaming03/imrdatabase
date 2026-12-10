@@ -4,7 +4,7 @@
   "_featuredNote": "Featured Aptoide code. Update start/end each promo period (Eastern time, ISO with offset: -04:00 EDT, -05:00 EST). The card hides itself after 'end'.",
   "featured": {"code": "DUBBIMR", "reward": "+5% cashback on every purchase", "start": "2026-10-29T20:02:00-04:00", "end": "2026-11-14T18:59:00-05:00", "link": "http://aptoi.de/Dubb_IMR_download"},
   "active": [
-    {"code": "SAMWICHULTIMATE3", "rewards": "1,000 Diamonds", "new": true},
+    {"code": "SAMWICHULTIMATE3", "rewards": "1,000 Diamonds", "expires": "2026-12-21", "new": true},
     {"code": "DECGIFT2026", "rewards": "3 Advanced Skill Scrolls, 3 5★ Dragon Eggs, 20M Coins, 1,000 Diamonds", "expires": "2026-12-31", "new": true},
     {"code": "IMRTHXGIVING26", "rewards": "Spirit Beast Soul Selection Chest, Superior Dragon Scale, Epic Phantom Dragon Eye, Blessing Selection Chest", "expires": "2026-12-07", "new": true},
     {"code": "IM999", "rewards": "30 Excellent Runes"},
