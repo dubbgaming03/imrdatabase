@@ -1,11 +1,14 @@
 /* Dubb_Gaming YouTube snapshot — id|published|views|seconds|title. Refreshed on request. */
-window.YT_SNAPSHOT="2026-12-08";
-window.YT_ROWS=`zVTZ8lYFEeg|2026-12-07|316|166|Massive changes to Campaign! New/Mid-Game players WATCH THIS!
-b_-WCifBUfU|2026-12-05|118|272|Championship Bracket Challenge!
-kBCcXSGVBN8|2026-12-03|351|761|Winter is here! Weekly Update!
-WgJjE7iSde4|2026-12-03|680|248|New LEGENDARY Hero AEL! Summoning!
-p2CzhgHW_bQ|2026-12-02|285|508|Patch Note HYPE!!! 3 December 2026
-BTvupur58oQ|2026-12-01|600|1512|Elemental City 30, 45, & 60 - December 2026
+window.YT_SNAPSHOT="2026-12-11";
+window.YT_ROWS=`9o5y32uGJ7g|2026-12-10|337|602|Weekly Update! 10 December 2026
+fqlShrUe_VM|2026-12-09|265|567|Patch Note HYPE!!! 10 December 2026
+LFVBNFGX6qQ|2026-12-08|550|2718|New LEGENDARY Hero AEL! Kit Review, Build, & Final Verdict
+zVTZ8lYFEeg|2026-12-07|419|166|Massive changes to Campaign! New/Mid-Game players WATCH THIS!
+b_-WCifBUfU|2026-12-05|132|272|Championship Bracket Challenge!
+kBCcXSGVBN8|2026-12-03|359|761|Winter is here! Weekly Update!
+WgJjE7iSde4|2026-12-03|707|248|New LEGENDARY Hero AEL! Summoning!
+p2CzhgHW_bQ|2026-12-02|289|508|Patch Note HYPE!!! 3 December 2026
+BTvupur58oQ|2026-12-01|653|1512|Elemental City 30, 45, & 60 - December 2026
 aoTiBjKb1yY|2026-11-22|364|357|Seven Sages of Liuli META RESONANCE Min/Max
 8qKOBLxlU9A|2026-11-21|288|284|Seven Sages of Liuli META BLEED Min/Max
 3dhpseriMLY|2026-11-20|324|314|Seven Sages of Liuli META DIRECT DAMAGE Min/Max
