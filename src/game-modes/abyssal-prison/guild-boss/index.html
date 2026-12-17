@@ -75,6 +75,35 @@ a.gmcard:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.35)}
 .uc b{margin-right:6px}
 .msoon{max-width:860px;margin:0 auto 24px;text-align:center;color:#ddd;font-size:13px;text-shadow:0 1px 3px rgba(0,0,0,.8)}
 @media (max-width:520px){.mhero{flex-direction:column;text-align:center}.mhero .gmimg{width:120px;height:120px;flex-basis:auto}}
+.gbtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.gbtog{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;cursor:pointer}
+.gbtog input{width:18px;height:18px;accent-color:var(--acc)}
+.gbstam{font-size:13px;font-weight:700;color:#7a5200;background:#f7ebc4;border:1px solid #e3c873;border-radius:999px;padding:3px 10px}
+.gbrows{display:flex;flex-direction:column;gap:8px;margin:0 0 14px}
+.gbrow{display:grid;grid-template-columns:34px 1fr 1.4fr 70px;gap:8px;align-items:center}
+.gbn{font-weight:800;color:var(--mute);text-align:center}
+.gbsel{width:100%;min-width:0;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+.gbgain{display:flex;align-items:center;gap:4px;font-size:14px;white-space:nowrap}
+.gbgain .gbi{width:22px;height:22px}
+.gbi{width:28px;height:28px;border-radius:6px;vertical-align:middle;flex:none}
+.gbt{width:100%;border-collapse:collapse;font-size:14px}
+.gbt th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);padding:6px 8px;border-bottom:1px solid var(--line)}
+.gbt th:not(:first-child),.gbt td:not(:first-child){text-align:right;white-space:nowrap}
+.gbt td{padding:6px 8px;border-bottom:1px solid var(--line)}
+.gbit{display:flex;align-items:center;gap:8px}
+.gbhi td{font-weight:800;font-size:15px}
+.gbnote{font-size:12.5px;color:var(--mute);margin:10px 0 0}
+.gbtabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.gbtabs button{font:inherit;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.gbtabs button.on{background:#f7ebc4;color:#7a5200;border-color:#e3c873}
+.gbcap{font-size:13px;color:var(--mute);margin:0 0 8px}
+.gbband{display:flex;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.gbbl{flex:0 0 120px;font-weight:800;color:#b07d12;font-size:14px}
+.gbitems{display:flex;flex-wrap:wrap;gap:6px}
+.gbchip{display:inline-flex;align-items:center;gap:4px;padding:3px 7px 3px 3px;border-radius:8px;border:1px solid var(--line);font-size:13px}
+.gbchip.gbr b{color:#3b82c4}
+.mbox .gbtip{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#f7ebc4 40%,transparent);border:1px solid #e3c873;font-size:14px}
+@media (max-width:560px){.gbrow{grid-template-columns:28px 1fr 70px}.gbn{grid-row:1}.gbrow .gbsel:nth-of-type(1){grid-column:2;grid-row:1}.gbgain{grid-column:3;grid-row:1}.gbrow .gbsel:nth-of-type(2){grid-column:2/4;grid-row:2}.gbband{flex-direction:column;align-items:flex-start;gap:6px}.gbbl{flex:none}}
 </style>
 <meta name="google-adsense-account" content="ca-pub-4771928066316852">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4771928066316852" crossorigin="anonymous"></script>
@@ -91,11 +120,15 @@ a.gmcard:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.35)}
 <p class="crumbs"><a href="/game-modes/">Game Modes</a><span>›</span><a href="/game-modes/abyssal-prison/">Abyssal Prison</a><span>›</span>Guild Boss</p>
 <div class="uc" role="note"><b>🚧 Under construction.</b>This page is a work in progress and will be filled in over time.</div>
 <section class="mhero"><div class="gmimg"><img src="/img/modes/guild-boss.webp" alt="Guild Boss"></div><div><h1>Guild Boss</h1><p>Guild members take turns on the Guild Boss. Your damage earns Conquer Points and daily rewards.</p><div class="gmrew"><span class="gmlbl">Rewards</span><span class="gmchip">Conquer Points</span><span class="gmchip">Daily rewards</span><span class="gmchip">Guild Activeness</span></div></div></section>
-<section class="mbox"><h2>How it works</h2><ul><li>Open once you join a guild. Each challenge costs <b>1 Guild Boss Stamina</b>, refilled to max at 02:00 (UTC+0) daily.</li><li>Rewards and <b>Conquer Points</b> scale with the damage you deal. Reach the Conquer Point goal to unlock a higher-level Guild Boss.</li><li>Daily challenge rewards arrive in your Reward Box at 02:00 (UTC+0) the next day.</li><li><b>Battle Test</b> lets you try lineups without spending stamina (no rewards, no ranking).</li><li><b>Raid</b> (quick clear) unlocks for a difficulty once a single challenge hits the damage cap.</li></ul></section>
+<section class="mbox"><h2>How it works</h2><ul><li>Unlocks once you join a guild, and is your <b>main source of daily Diamonds</b>.</li><li>You get <b>2 Guild Boss Stamina</b> a day (<b>+1 with the Monthly Card</b>), refilled to max at 02:00 (UTC+0). Each challenge costs 1 Stamina.</li><li>Rewards and <b>Conquer Points</b> scale with the damage you deal. Reach the Conquer Point goal to unlock a higher-level Guild Boss.</li><li>Daily challenge rewards arrive in your Reward Box at 02:00 (UTC+0) the next day.</li><li><b>Battle Test</b> lets you try lineups without spending stamina (no rewards, no ranking).</li><li><b>Raid</b> (quick clear) unlocks for a difficulty once a single challenge hits the damage cap.</li></ul><p class="gbtip"><b>Tip:</b> rewards depend on which damage range you reach on each boss. Using 1 Stamina for a partial hit on a higher boss and another to max out a lower one can beat spending both on the higher boss. Try it in the calculator below.</p></section>
+<section class="mbox" id="calculator"><h2>Reward calculator</h2><p style="margin:0 0 12px;color:var(--mute);font-size:14px">Pick the boss and the damage you expect to deal with each Stamina to see your daily and monthly rewards.</p><div id="gbcalc"></div></section>
+<section class="mbox" id="rewards"><h2>Rewards by boss level</h2><div id="gbtables"></div></section>
 <section class="mbox" hidden><h2>Videos from Dubb</h2><div class="mvids" id="mvids"></div></section>
 <p class="msoon">Full guide with teams, builds and tips coming soon.</p>
 <footer class="sitefoot">Infinite Magicraid Database is a fan-made site by <a href="https://www.youtube.com/@Dubb_Gaming" rel="noopener">Dubb</a>. It is not affiliated with or endorsed by the game's developer or publisher. Game names and images belong to their owners.<br><a href="/heroes/">Hero Tier List</a> · <a href="/bracket/">Bracket Challenge</a> · <a href="/privacy/">Privacy Policy</a></footer>
 </main>
+<script src="/assets/gb-data.js"></script>
+<script src="/assets/gb-calc.js"></script>
 <script src="/assets/videos.js"></script>
 <script>
 (function(){var K=["guild boss"],box=document.getElementById("mvids");if(!box||!window.YT_ROWS)return;
