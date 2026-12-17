@@ -1988,7 +1988,7 @@ window.HERO_EQ={
   ]
  },
  "Valkyrie": {
-  "lv": 200,
+  "lv": 170,
   "goals": [
    [
     "HP",
@@ -2373,6 +2373,65 @@ window.HERO_EQ={
    5321,
    5331,
    6321
+  ]
+ },
+ "Kijuro": {
+  "lv": 170,
+  "goals": [
+   [
+    "ATK",
+    "40K",
+    "50K",
+    "60K"
+   ],
+   [
+    "Crit DMG",
+    "200%",
+    "275%",
+    "350%"
+   ],
+   [
+    "SPD",
+    "2,400",
+    "2,600",
+    "2,800"
+   ]
+  ],
+  "gear": [
+   "Fast Killing",
+   "Devouring",
+   "Swift Blade"
+  ],
+  "aura": [
+   "Victory Rush",
+   "Deep Targeting",
+   "Combat Vanguard",
+   "Shattered Cloud"
+  ],
+  "echo": [
+   "Victory Sprint",
+   "The Traveler's Diary",
+   "Bloodmoon Mask"
+  ],
+  "gem": [
+   "Crimson Blade Crystal"
+  ],
+  "emblems": [
+   1121,
+   2111,
+   2131,
+   3111,
+   3121,
+   4111,
+   4121,
+   5111,
+   5131,
+   6111,
+   1311,
+   2311,
+   3321,
+   4331,
+   5321
   ]
  }
 };
