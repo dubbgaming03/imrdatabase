@@ -104,6 +104,18 @@ a.gmcard:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.35)}
 .gbchip.gbr b{color:#3b82c4}
 .mbox .gbtip{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#f7ebc4 40%,transparent);border:1px solid #e3c873;font-size:14px}
 @media (max-width:560px){.gbrow{grid-template-columns:28px 1fr 70px}.gbn{grid-row:1}.gbrow .gbsel:nth-of-type(1){grid-column:2;grid-row:1}.gbgain{grid-column:3;grid-row:1}.gbrow .gbsel:nth-of-type(2){grid-column:2/4;grid-row:2}.gbband{flex-direction:column;align-items:flex-start;gap:6px}.gbbl{flex:none}}
+.mhero{position:relative}#gbmech{margin-top:6px;position:relative}
+.gbmbtn{font:inherit;font-size:12px;font-weight:800;padding:4px 11px;border-radius:999px;background:#3b2a5c;color:#f3e9ff;border:1px solid #8d6fc4;cursor:pointer}
+.gbmbtn:hover,.gbmbtn[aria-expanded=true]{background:#4d3778}
+.gbmbtn:focus-visible{outline:2px solid #e3c873;outline-offset:2px}
+.gbmpop{text-align:left;position:absolute;z-index:30;top:calc(100% + 8px);left:0;width:min(560px,calc(100vw - 32px));max-height:70vh;overflow:auto;padding:14px 16px;border-radius:14px;background:var(--card);color:var(--ink);border:1px solid #8d6fc4;box-shadow:0 14px 34px rgba(0,0,0,.4);font-size:14px;line-height:1.5}
+.gbmpop[hidden]{display:none}
+.gbmhd{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:16px}
+.gbmx{font:inherit;font-size:22px;line-height:1;width:32px;height:32px;border:0;border-radius:8px;background:transparent;color:var(--mute);cursor:pointer}
+.gbmsum{margin:0 0 10px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,#8d6fc4 16%,transparent)}
+.gbmpop dl{margin:0}.gbmpop dt{font-weight:800;margin-top:8px}.gbmpop dd{margin:2px 0 0;color:var(--mute)}
+.gbmsrc{margin:10px 0 0;font-size:12px;color:var(--mute)}
+@media(max-width:560px){.gbmpop{position:fixed;left:16px;right:16px;top:auto;bottom:16px;width:auto}}
 </style>
 <meta name="google-adsense-account" content="ca-pub-4771928066316852">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4771928066316852" crossorigin="anonymous"></script>
@@ -118,7 +130,7 @@ a.gmcard:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.35)}
 <p class="sub" style="text-align:center;text-transform:uppercase;letter-spacing:.16em;font-weight:700;color:#e9c765">Game Modes</p>
 <nav class="ptabs" aria-label="Site sections"><a href="/">Home</a><a href="/heroes/">Heroes</a><a href="/echoes/">Echoes</a><a href="/spirit-beasts/">Spirit Beasts</a><a href="/arcane-gems/">Arcane Gems</a><a class="on" href="/game-modes/" aria-current="page">Game Modes</a><a href="/codes/">Codes</a><a href="/bracket/">Bracket Challenge</a></nav>
 <p class="crumbs"><a href="/game-modes/">Game Modes</a><span>›</span><a href="/game-modes/abyssal-prison/">Abyssal Prison</a><span>›</span>Guild Boss</p>
-<section class="mhero"><div class="gmimg"><img src="/img/modes/guild-boss.webp" alt="Guild Boss"></div><div><h1>Guild Boss</h1><p>Guild members take turns on the Guild Boss. Your damage earns Conquer Points and daily rewards.</p><div class="gmrew"><span class="gmlbl">Rewards</span><span class="gmchip">Conquer Points</span><span class="gmchip">Daily rewards</span><span class="gmchip">Guild Activeness</span></div></div></section>
+<section class="mhero"><div class="gmimg"><img src="/img/modes/guild-boss.webp" alt="Guild Boss"></div><div><h1>Guild Boss</h1><p>Guild members take turns on the Guild Boss. Your damage earns Conquer Points and daily rewards.</p><div class="gmrew"><span class="gmlbl">Rewards</span><span class="gmchip">Conquer Points</span><span class="gmchip">Daily rewards</span><span class="gmchip">Guild Activeness</span></div><div class="gmrew" id="gbmech"><span class="gmlbl">Boss</span><button type="button" class="gbmbtn" aria-expanded="false" aria-controls="gbmpop">Boss Mechanics <span aria-hidden="true">ⓘ</span></button><div class="gbmpop" id="gbmpop" role="dialog" aria-label="Boss Mechanics" hidden></div></div></div></section>
 <section class="mbox"><h2>How it works</h2><ul><li>Unlocks once you join a guild, and is your <b>main source of daily Diamonds</b>.</li><li>You get <b>2 Guild Boss Stamina</b> a day (<b>+1 with the Monthly Card</b>), refilled to max at 02:00 (UTC+0). Each challenge costs 1 Stamina.</li><li>Rewards and <b>Conquer Points</b> scale with the damage you deal. Reach the Conquer Point goal to unlock a higher-level Guild Boss.</li><li>Daily challenge rewards arrive in your Reward Box at 02:00 (UTC+0) the next day.</li><li><b>Battle Test</b> lets you try lineups without spending stamina (no rewards, no ranking).</li><li><b>Raid</b> (quick clear) unlocks for a difficulty once a single challenge hits the damage cap.</li></ul><p class="gbtip"><b>Tip:</b> rewards depend on which damage range you reach on each boss. Using 1 Stamina for a partial hit on a higher boss and another to max out a lower one can beat spending both on the higher boss. Try it in the calculator below.</p></section>
 <section class="mbox" id="calculator"><h2>Reward calculator</h2><p style="margin:0 0 12px;color:var(--mute);font-size:14px">Pick the boss and the damage you expect to deal with each Stamina to see your daily and monthly rewards.</p><div id="gbcalc"></div></section>
 <section class="mbox" id="rewards"><h2>Rewards by boss level</h2><div id="gbtables"></div></section>
@@ -127,7 +139,7 @@ a.gmcard:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.35)}
 <footer class="sitefoot">Infinite Magicraid Database is a fan-made site by <a href="https://www.youtube.com/@Dubb_Gaming" rel="noopener">Dubb</a>. It is not affiliated with or endorsed by the game's developer or publisher. Game names and images belong to their owners.<br><a href="/heroes/">Hero Tier List</a> · <a href="/bracket/">Bracket Challenge</a> · <a href="/privacy/">Privacy Policy</a></footer>
 </main>
 <script src="/assets/gb-data.js"></script>
-<script src="/assets/gb-calc.js"></script>
+<script src="/assets/gb-boss.js" defer></script><script src="/assets/gb-calc.js"></script>
 <script src="/assets/videos.js"></script>
 <script>
 (function(){var K=["guild boss"],box=document.getElementById("mvids");if(!box||!window.YT_ROWS)return;
