@@ -68,7 +68,7 @@ MODES = {
         "hub": "abyssal-prison",
         "name": "Guild Boss",
         "short": "Guild members take turns on the Guild Boss. Your damage earns Conquer Points and daily rewards.",
-        "rewards": ["Conquer Points", "Daily rewards", "Guild Activeness"],
+        "rewards": ["Diamonds", "Daily rewards", "Guild Activeness"],
         "facts": [
             "Open once you join a guild. Each challenge costs <b>1 Guild Boss Stamina</b>, refilled to max at 02:00 (UTC+0) daily.",
             "Rewards and <b>Conquer Points</b> scale with the damage you deal. Reach the Conquer Point goal to unlock a higher-level Guild Boss.",
