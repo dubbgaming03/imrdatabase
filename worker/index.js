@@ -159,11 +159,14 @@ async function handleApi(req, env, url) {
     }
     // End of week: archive everything, then clear brackets, results and players so picks stay closed
     // until the next 64 players are posted.
+    // Optional body: { skipArchive: true } when the outgoing week is already archived (e.g. the event
+    // name was changed first), and { keepEvent: true } to keep the current event name and deadline.
     if (req.method === "POST" && what === "new-event") {
-      const archived = await snapshot(db);
+      const cur = await getKV(db, "config", { event: "", deadline: null, players: {} });
+      const archived = b && b.skipArchive ? 0 : await snapshot(db);
       const cleared = (await db.prepare("DELETE FROM bracket_entries").run()).meta.changes;
       await putKV(db, "results", {});
-      await putKV(db, "config", { event: "", deadline: null, players: {} });
+      await putKV(db, "config", b && b.keepEvent ? { event: cur.event || "", deadline: cur.deadline || null, players: {} } : { event: "", deadline: null, players: {} });
       return json({ ok: true, archived, cleared });
     }
     if (req.method === "POST" && what === "archive") return json({ ok: true, archived: await snapshot(db) });
