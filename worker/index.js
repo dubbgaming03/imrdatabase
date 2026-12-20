@@ -121,7 +121,7 @@ async function handleApi(req, env, url) {
     if (!adminSecret(env)) return fail("The admin password isn't set up on the server yet (BRACKET_ADMIN_KEY is missing).", 503);
     if (!admin) return fail("Admin password is wrong.", 401);
     const what = path.slice(6);
-    if (req.method === "GET" && what === "check") return json({ ok: true });
+    if (req.method === "GET" && what === "check") return json({ ok: true, newEventOptions: true });
     const b = await readBody(req);
     if (req.method === "POST" && what === "config") {
       if (!b) return fail("Missing settings.");
