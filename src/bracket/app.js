@@ -165,7 +165,7 @@ function renderPicks(main) {
     main.prepend(h("div", { class: "note signbar" }, ME.user.avatar ? h("img", { src: ME.user.avatar, alt: "", class: "meav sm" }) : null,
       h("span", {}, "Signed in as ", h("b", {}, ME.user.display), ` (@${ME.user.username}). Your results will be saved to `, h("a", { href: "#mine", onclick: (e) => { e.preventDefault(); S.tab = "mine"; try { history.replaceState(null, "", "#mine"); } catch {} window.scrollTo(0, 0); render(); } }, "My results"), ".")));
   } else if (ME.enabled) {
-    const btn = h("a", { class: "discbtn", href: "/api/auth/discord?next=" + encodeURIComponent("/bracket/") }); btn.innerHTML = DISC_SVG; btn.append("Sign in with Discord");
+    const btn = h("a", { class: "discbtn", rel: "nofollow", href: "/api/auth/discord?next=" + encodeURIComponent("/bracket/") }); btn.innerHTML = DISC_SVG; btn.append("Sign in with Discord");
     main.prepend(h("section", { class: "panel signbar" }, h("div", { style: "flex:1;min-width:220px" }, h("b", {}, "Sign in with Discord"), h("div", { class: "muted", style: "font-size:13px" }, "Optional. Keeps a history of every bracket you enter, with your place and points, in My results.")), btn));
   }
   const existing = myEntry();
@@ -496,7 +496,7 @@ function renderMine(main) {
   if (!ME.loaded) { loadMe(); main.append(h("div", { class: "panel empty" }, "Loading your account…")); return; }
   if (ME.err) { main.append(h("div", { class: "note warn" }, ME.err)); return; }
   if (!ME.user) {
-    const btn = h("a", { class: "discbtn", href: "/api/auth/discord?next=" + encodeURIComponent("/bracket/#mine") }); btn.innerHTML = DISC_SVG; btn.append("Sign in with Discord");
+    const btn = h("a", { class: "discbtn", rel: "nofollow", href: "/api/auth/discord?next=" + encodeURIComponent("/bracket/#mine") }); btn.innerHTML = DISC_SVG; btn.append("Sign in with Discord");
     main.append(h("section", { class: "panel", style: "text-align:center" },
       ME.msg ? h("div", { class: "note warn" }, ME.msg) : null,
       h("h2", { style: "margin:0 0 6px" }, "My results"),

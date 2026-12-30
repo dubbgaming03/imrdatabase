@@ -73,6 +73,6 @@ function cp(a,b){fs.mkdirSync(b,{recursive:true});for(const f of fs.readdirSync(
  {const TAG=`<meta name="google-adsense-account" content="ca-pub-4771928066316852">\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4771928066316852" crossorigin="anonymous"></script>\n`;
   const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):e.name.endsWith(".html")?[path.join(d,e.name)]:[]);
   for(const f of walk(DIST)){const h=fs.readFileSync(f,"utf8");if(h.includes("google-adsense-account")||/name="robots" content="noindex"/.test(h)&&!f.endsWith("404.html")||!h.includes("</head>"))continue;fs.writeFileSync(f,h.replace("</head>",TAG+"</head>"))}}
- fs.writeFileSync(path.join(DIST,"robots.txt"),`User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+ fs.writeFileSync(path.join(DIST,"robots.txt"),`User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
  console.log("pages:",n,"sitemap urls:",urls.length,"errors:",errs.length?errs.slice(0,5):0);
 })();
