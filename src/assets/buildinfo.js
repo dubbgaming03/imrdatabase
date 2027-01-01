@@ -1,1 +1,1 @@
-window.BUILD_DATE="2026-12-30";
+window.BUILD_DATE="2027-01-01";
