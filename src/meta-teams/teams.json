@@ -1,0 +1,842 @@
+{
+ "updated": "2027-01-01",
+ "label": "January 2027",
+ "cols": [
+  {
+   "t": "HP Burning",
+   "h": [
+    {
+     "n": "Guan Yu",
+     "s": "guan-yu",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Brigid",
+     "s": "brigid",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Valkyrie",
+     "s": "valkyrie",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Wael",
+     "s": "wael",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Suzuran",
+     "s": "suzuran",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Erato",
+     "s": "erato",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Penny",
+     "s": "penny",
+     "lte": false,
+     "eye": false
+    }
+   ],
+   "pve": {
+    "boss": "Nezha",
+    "team": [
+     "Valkyrie",
+     "Guan Yu",
+     "Suzuran",
+     "Penny",
+     "Wael"
+    ],
+    "pet": {
+     "n": "Radiant Crystal Sabertooth",
+     "s": "radiant-crystal-sabertooth"
+    }
+   }
+  },
+  {
+   "t": "Burn",
+   "h": [
+    {
+     "n": "Brigid",
+     "s": "brigid",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Noel",
+     "s": "noel",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Kaine",
+     "s": "kaine",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Izanami",
+     "s": "izanami",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Ulrik",
+     "s": "ulrik",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Boone",
+     "s": "boone",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Amoriel",
+     "s": "amoriel",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Sotra",
+     "s": "sotra",
+     "lte": false,
+     "eye": false
+    }
+   ],
+   "pve": {
+    "boss": "Luz",
+    "team": [
+     "Amoriel",
+     "Noel",
+     "Brigid",
+     "Ulrik",
+     "Kaine"
+    ],
+    "pet": {
+     "n": "Calamity Bone Dragon",
+     "s": "calamity-bone-dragon"
+    }
+   }
+  },
+  {
+   "t": "Internal Injury",
+   "h": [
+    {
+     "n": "Boomagi",
+     "s": "boomagi",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Felicia",
+     "s": "felicia",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Taz",
+     "s": "taz",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "White",
+     "s": "white",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Yao Xi",
+     "s": "yao-xi",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Bill",
+     "s": "bill",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Jubei",
+     "s": "jubei",
+     "lte": false,
+     "eye": false
+    }
+   ],
+   "pve": {
+    "boss": "Aniru",
+    "team": [
+     "Taz",
+     "Yao Xi",
+     "White",
+     "Boomagi",
+     "Bill"
+    ],
+    "pet": {
+     "n": "Radiant Crystal Sabertooth",
+     "s": "radiant-crystal-sabertooth"
+    }
+   }
+  },
+  {
+   "t": "Resonance",
+   "h": [
+    {
+     "n": "Nikilith",
+     "s": "nikilith",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Olenna",
+     "s": "olenna",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Boone",
+     "s": "boone",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Apsara",
+     "s": "apsara",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Skadi",
+     "s": "skadi",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Marie",
+     "s": "marie",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "McCarty",
+     "s": "mccarty",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Boomagi",
+     "s": "boomagi",
+     "lte": true,
+     "eye": false
+    }
+   ],
+   "pve": {
+    "boss": "Zhongming",
+    "team": [
+     "McCarty",
+     "Skadi",
+     "Nikilith",
+     "Olenna",
+     "Boone"
+    ],
+    "pet": {
+     "n": "Phantom Seahorse",
+     "s": "phantom-seahorse"
+    }
+   }
+  },
+  {
+   "t": "Bleed",
+   "h": [
+    {
+     "n": "Wences",
+     "s": "wences",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Mont Dan",
+     "s": "mont-dan",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Genjiro",
+     "s": "genjiro",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Ael",
+     "s": "ael",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Nikilith",
+     "s": "nikilith",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Izanami",
+     "s": "izanami",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Mutsuki",
+     "s": "mutsuki",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Trapero",
+     "s": "trapero",
+     "lte": false,
+     "eye": false
+    }
+   ],
+   "pve": {
+    "boss": "Sun Wukong",
+    "team": [
+     "Mont Dan",
+     "Wences",
+     "Tatron",
+     "Izanami",
+     "Ael"
+    ],
+    "pet": {
+     "n": "Radiant Crystal Sabertooth",
+     "s": "radiant-crystal-sabertooth"
+    }
+   }
+  },
+  {
+   "t": "Poison",
+   "h": [
+    {
+     "n": "Bastet",
+     "s": "bastet",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Hades",
+     "s": "hades",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Khros",
+     "s": "khros",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Chiyo",
+     "s": "chiyo",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Durga",
+     "s": "durga",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Sheena",
+     "s": "sheena",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Cadrian",
+     "s": "cadrian",
+     "lte": false,
+     "eye": false
+    }
+   ],
+   "pve": {
+    "boss": "Mo Xi",
+    "team": [
+     "Durga",
+     "Chiyo",
+     "Bastet",
+     "Khros",
+     "Hades"
+    ],
+    "pet": {
+     "n": "Heavy-armored Rhinoceros",
+     "s": "heavy-armored-rhinoceros"
+    }
+   }
+  },
+  {
+   "t": "Direct Damage",
+   "h": [
+    {
+     "n": "Amphitrite",
+     "s": "amphitrite",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Noel",
+     "s": "noel",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Boreas",
+     "s": "boreas",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Kijuro",
+     "s": "kijuro",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Skadi",
+     "s": "skadi",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Muhamrid",
+     "s": "muhamrid",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Pelor",
+     "s": "pelor",
+     "lte": false,
+     "eye": false
+    }
+   ],
+   "pve": {
+    "boss": "Charger",
+    "team": [
+     "Pelor",
+     "Muhamrid",
+     "Amphitrite",
+     "Kijuro",
+     "Noel"
+    ],
+    "pet": {
+     "n": "Scarlet Celestial Loong",
+     "s": "scarlet-celestial-loong"
+    }
+   }
+  },
+  {
+   "t": "Loong's Wrath",
+   "h": [
+    {
+     "n": "Amphitrite",
+     "s": "amphitrite",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Guan Yu",
+     "s": "guan-yu",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Brigid",
+     "s": "brigid",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Olenna",
+     "s": "olenna",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Suzuran",
+     "s": "suzuran",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Boone",
+     "s": "boone",
+     "lte": false,
+     "eye": true
+    }
+   ]
+  },
+  {
+   "t": "HP Deduction",
+   "h": [
+    {
+     "n": "Mont Dan",
+     "s": "mont-dan",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Brigid",
+     "s": "brigid",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Ael",
+     "s": "ael",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Kaine",
+     "s": "kaine",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Olenna",
+     "s": "olenna",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Izanami",
+     "s": "izanami",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Apsara",
+     "s": "apsara",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "White",
+     "s": "white",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Ghoster",
+     "s": "ghoster",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Murong Jing",
+     "s": "murong-jing",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Tatron",
+     "s": "tatron",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Hania",
+     "s": "hania",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Anze",
+     "s": "anze",
+     "lte": false,
+     "eye": false
+    }
+   ]
+  },
+  {
+   "t": "Attribute Steal",
+   "h": [
+    {
+     "n": "Boreas",
+     "s": "boreas",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Boomagi",
+     "s": "boomagi",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Chiyo",
+     "s": "chiyo",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Genjiro",
+     "s": "genjiro",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Ulrik",
+     "s": "ulrik",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Nikilith",
+     "s": "nikilith",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Trapero",
+     "s": "trapero",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Wael",
+     "s": "wael",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Anze",
+     "s": "anze",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Mutsuki",
+     "s": "mutsuki",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Kratos",
+     "s": "kratos",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Kallana",
+     "s": "kallana",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Jubei",
+     "s": "jubei",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Tatron",
+     "s": "tatron",
+     "lte": false,
+     "eye": false
+    }
+   ]
+  },
+  {
+   "t": "Pursue & Attack",
+   "h": [
+    {
+     "n": "Wences",
+     "s": "wences",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Noel",
+     "s": "noel",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Marie",
+     "s": "marie",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Kaine",
+     "s": "kaine",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Skadi",
+     "s": "skadi",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Valkyrie",
+     "s": "valkyrie",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Kijuro",
+     "s": "kijuro",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Guan Yu",
+     "s": "guan-yu",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Erato",
+     "s": "erato",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Suzuran",
+     "s": "suzuran",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Yao Xi",
+     "s": "yao-xi",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Felicia",
+     "s": "felicia",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Telyss",
+     "s": "telyss",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Kallana",
+     "s": "kallana",
+     "lte": false,
+     "eye": false
+    }
+   ]
+  },
+  {
+   "t": "Control",
+   "h": [
+    {
+     "n": "Hades",
+     "s": "hades",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Bastet",
+     "s": "bastet",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Khros",
+     "s": "khros",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Marie",
+     "s": "marie",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Taz",
+     "s": "taz",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Amoriel",
+     "s": "amoriel",
+     "lte": false,
+     "eye": true
+    },
+    {
+     "n": "Amphitrite",
+     "s": "amphitrite",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Durga",
+     "s": "durga",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Sheena",
+     "s": "sheena",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Pelor",
+     "s": "pelor",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Cadrian",
+     "s": "cadrian",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Giselle",
+     "s": "giselle",
+     "lte": true,
+     "eye": false
+    },
+    {
+     "n": "Trapero",
+     "s": "trapero",
+     "lte": false,
+     "eye": false
+    },
+    {
+     "n": "Lydia",
+     "s": "lydia",
+     "lte": true,
+     "eye": false
+    }
+   ]
+  }
+ ]
+}

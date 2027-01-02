@@ -65,6 +65,7 @@ function cp(a,b){fs.mkdirSync(b,{recursive:true});for(const f of fs.readdirSync(
   fs.rmSync(path.join(DIST,"codes","codes.json"),{force:true});
   urls.push(SITE+"/codes/")}
  urls.push(SITE+"/echoes/");
+ urls.push(SITE+"/meta-teams/");fs.rmSync(path.join(DIST,"meta-teams","teams.json"),{force:true});
  urls.push(SITE+"/game-modes/");
  for(const p of ["abyssal-prison/","abyssal-prison/wuthering-coast/","abyssal-prison/guild-boss/","abyssal-prison/seven-sages-of-liuli/","abyssal-prison/demon-conquest/"]) urls.push(SITE+"/game-modes/"+p);
  const today=BD;
